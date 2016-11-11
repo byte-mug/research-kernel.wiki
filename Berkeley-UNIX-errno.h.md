@@ -79,9 +79,9 @@ ERPCMISMATCH | 73 | RPC version wrong  | Network File System
 EPROGUNAVAIL | 74 | RPC prog. not avail  | Network File System  
 EPROGMISMATCH | 75 | Program version wrong  | Network File System  
 EPROCUNAVAIL | 76 | Bad procedure for program  | Network File System  
-ENOLCK | 77 | No locks available  | Network File System  
-ENOSYS | 78 | Function not implemented  | Network File System  
-EFTYPE | 79 | Inappropriate file type or format  | Network File System  
-EAUTH | 80 | Authentication error  | Network File System  
-ENEEDAUTH | 81 | Need authenticator  | Network File System  
-ELAST | 81 | Must be equal largest errno  | Network File System  
+ENOLCK | 77 | No locks available  | 
+ENOSYS | 78 | Function not implemented  | 
+EFTYPE | 79 | Inappropriate file type or format  | 
+EAUTH | 80 | Authentication error  | 
+ENEEDAUTH | 81 | Need authenticator  | 
+ELAST | 81 | Must be equal largest errno  | 
