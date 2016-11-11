@@ -64,8 +64,8 @@ ESHUTDOWN | 58 | Can't send after socket shutdown  | ipc/network software -- ope
 ETOOMANYREFS | 59 | Too many references: can't splice  | ipc/network software -- operational errors  
 ETIMEDOUT | 60 | Operation timed out  | ipc/network software -- operational errors  
 ECONNREFUSED | 61 | Connection refused  | ipc/network software -- operational errors  
-ELOOP | 62 | Too many levels of symbolic links  | ipc/network software -- operational errors  
-ENAMETOOLONG | 63 | File name too long  | ipc/network software -- operational errors  
+ELOOP | 62 | Too many levels of symbolic links  | 
+ENAMETOOLONG | 63 | File name too long  | 
 EHOSTDOWN | 64 | Host is down  | should be rearranged  
 EHOSTUNREACH | 65 | No route to host  | should be rearranged  
 ENOTEMPTY | 66 | Directory not empty  | should be rearranged  
