@@ -22,5 +22,5 @@ Instead of doing this:
 We should (try to) do this:
 
 ```c
-#include <arch_priv/mmu.h>
+#include <arch_priv/mmu.h> // all architectures, that have an mmu.h-file
 ```
