@@ -10,13 +10,13 @@ Currently (for i686) the architecture-name is used for this architecture-specifi
 
 Instead of doing this:
 ```c
-#include <x86/mmu.h>     //i868 only
-#include <or1k/mmu.h>    //OpenRISC 1000 only
-#include <sparc/mmu.h>   //SPARC only
-#include <sparc64/mmu.h> //SPARC64 only
-#include <arm/mmu.h>     //ARM-32 only
-#include <arm64/mmu.h>   //ARM-64 only
-#include <riscv/mmu.h>   //RISC-V only
+#include <x86/mmu.h>     // i868 only
+#include <or1k/mmu.h>    // OpenRISC 1000 only
+#include <sparc/mmu.h>   // SPARC only
+#include <sparc64/mmu.h> // SPARC64 only
+#include <arm/mmu.h>     // ARM-32 only
+#include <arm64/mmu.h>   // ARM-64 only
+#include <riscv/mmu.h>   // RISC-V only
 ```
 
 We should (try to) do this:
