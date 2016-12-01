@@ -6,7 +6,7 @@ But this model has a caveat: If you try to specify "the last 4096 bytes of the 3
 
 In order to avoid this problem, we specify the first and the last valid address within a range. This model is seldom used in software and - sometimes - bit confusing, but it bears huge benefits.
 
-```
+```c
 /* Method to represent a range. */
 vaddr_t begin = ...; /* The begin of the address range */
 size_t  size  = ...; /* The size of the address range (must be at least 1). */
